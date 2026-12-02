@@ -1,0 +1,23 @@
+# Local source files, ledgers, and generated reports
+inputs/
+outputs/
+data/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.tsv
+销售周报台账*.json
+ledger*.json
+*-metrics.json
+*.json.lock
+罚款表*.md
+本周罚款*.md
+
+# Local runtimes and credentials
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
